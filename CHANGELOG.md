@@ -1,5 +1,12 @@
 # Changelog
 
+## [0.2.1](https://github.com/GoldenPoisonedApple/shirase-discord/compare/shirase-discord-v0.2.0...shirase-discord-v0.2.1) (2026-12-09)
+
+
+### Features
+
+* change toolchain version 1.99.1 -&gt; 1.99 ([06341e8](https://github.com/GoldenPoisonedApple/shirase-discord/commit/06341e8aa252fd857b786c5ff1c20604686af935))
+
 ## [0.2.0](https://github.com/GoldenPoisonedApple/shirase-discord/compare/shirase-discord-v0.1.4...shirase-discord-v0.2.0) (2026-10-28)
 
 
